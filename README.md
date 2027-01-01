@@ -1,11 +1,13 @@
 
 # Aegis LLM Setting
 
+Do not commit a real NVIDIA API key. Load it from an environment variable (for example `NVIDIA_API_KEY` or `OPENAI_API_KEY`) or from a local untracked config file such as `.env`.
+
 cat >> ~/.bashrc <<'EOF'
 
 export OPENAI_API_BASE="https://integrate.api.nvidia.com/v1"
 
-export OPENAI_API_KEY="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"
+export OPENAI_API_KEY="${NVIDIA_API_KEY:-YOUR_NVIDIA_API_KEY}"
 
 EOF
 
